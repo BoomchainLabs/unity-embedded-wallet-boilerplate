@@ -6,8 +6,8 @@ settings:
 
 dependencies:
   '@react-oauth/google':
-    specifier: ^0.12.1
-    version: 0.12.1(react-dom@18.3.1)(react@18.3.1)
+    specifier: ^0.13.4
+    version: 0.13.4(react-dom@18.3.1)(react@18.3.1)
   react:
     specifier: ^18.2.0
     version: 18.3.1
@@ -15,8 +15,8 @@ dependencies:
     specifier: ^18.2.0
     version: 18.3.1(react@18.3.1)
   react-unity-webgl:
-    specifier: ^9.5.2
-    version: 9.5.2(react@18.3.1)
+    specifier: ^9.9.0
+    version: 9.9.0(react@18.3.1)
 
 devDependencies:
   '@types/react':
@@ -506,8 +506,8 @@ packages:
       '@jridgewell/sourcemap-codec': 1.4.15
     dev: true
 
-  /@react-oauth/google@0.12.1(react-dom@18.3.1)(react@18.3.1):
-    resolution: {integrity: sha512-qagsy22t+7UdkYAiT5ZhfM4StXi9PPNvw0zuwNmabrWyMKddczMtBIOARflbaIj+wHiQjnMAsZmzsUYuXeyoSg==}
+  /@react-oauth/google@0.13.4(react-dom@18.3.1)(react@18.3.1):
+    resolution: {integrity: sha512-hGKyNEH+/PK8M0sFEuo3MAEk0txtHpgs94tDQit+s2LXg7b6z53NtzHfqDvoB2X8O6lGB+FRg80hY//X6hfD+w==}
     peerDependencies:
       react: '>=16.8.0'
       react-dom: '>=16.8.0'
@@ -909,8 +909,8 @@ packages:
     engines: {node: '>=0.10.0'}
     dev: true
 
-  /react-unity-webgl@9.5.2(react@18.3.1):
-    resolution: {integrity: sha512-m/vYHoIF5zNev/yxq6tBWOHg4LKcD9npHWzvIwDQcgTwKZFLnD3s7VUkueT8Z3cmrhEylCXq9P2zai28chW2Mw==}
+  /react-unity-webgl@9.9.0(react@18.3.1):
+    resolution: {integrity: sha512-oxjSiVlOkyj85p+Qq3DBQXgnEfadSHRfX1YrKn3k7/yIAraVFv3vSd9v4P2t3/pK5ZH8qMwVcGWAyHgFo3tk+A==}
     peerDependencies:
       react: '>=16.8.0'
     dependencies:
